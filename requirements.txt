@@ -1,0 +1,12 @@
+streamlit
+requests
+pandas
+python - dotenv
+openai
+google - api - python - client
+apscheduler
+fpdf
+beautifulsoup4
+google - generativeai
+matplotlib
+wordcloud

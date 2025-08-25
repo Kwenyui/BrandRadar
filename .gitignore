@@ -1,0 +1,22 @@
+.env
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+
+# Virtual environment
+.venv/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Media / large files to track with LFS
+*.mp4
+*.pdf
+
